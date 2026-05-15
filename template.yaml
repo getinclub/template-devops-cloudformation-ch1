@@ -1,0 +1,5 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: Student extends this template with a Lambda execution IAM role.
+Resources:
+  PlaceholderHandle:
+    Type: AWS::CloudFormation::WaitConditionHandle
