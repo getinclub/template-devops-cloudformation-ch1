@@ -1,5 +1,6 @@
 AWSTemplateFormatVersion: "2010-09-09"
-Description: Student extends this template with a Lambda execution IAM role.
+Description: TODO — IAM role for Lambda execution (replace PlaceholderHandle with real IAM resources)
+
 Resources:
   PlaceholderHandle:
     Type: AWS::CloudFormation::WaitConditionHandle
